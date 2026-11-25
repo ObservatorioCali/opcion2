@@ -191,5 +191,8 @@ https://lookerstudio.google.com/embed/reporting/3aff0c16-eeef-4fc3-bd94-382b3279
 Tablero Tematico En-torno a tu bienestar - Cancer:
 https://datastudio.google.com/embed/reporting/da3fa4e1-bfbb-4882-8e94-763ee73503ff/page/p_ogjvoicp1d
 
+En-torno a tu Bienestar - Enfermedades Crónicas:
+https://datastudio.google.com/embed/reporting/7c178efe-33dc-4f84-9d4d-cd2b872942e5/page/p_ogjvoicp1d
+
 Vigilancia de Polvora - temporada decembrina:
 https://lookerstudio.google.com/embed/reporting/b3e1eae8-a790-45ae-a874-6472e1ef3ed9/page/esEzE
