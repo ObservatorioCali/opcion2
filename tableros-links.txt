@@ -196,3 +196,9 @@ https://datastudio.google.com/embed/reporting/7c178efe-33dc-4f84-9d4d-cd2b872942
 
 Vigilancia de Polvora - temporada decembrina:
 https://lookerstudio.google.com/embed/reporting/b3e1eae8-a790-45ae-a874-6472e1ef3ed9/page/esEzE
+
+ABIMA
+----
+
+Administración de Bienes Inmuebles, Muebles y Automotores:
+https://datastudio.google.com/embed/reporting/dd8444b0-e208-4f7f-aca5-78790387d527/page/p_j5gpuj8s2d

@@ -429,6 +429,7 @@ body.cinematic-leave .cinematic-transition::after{
   letter-spacing:.4px;
   text-transform:uppercase;
 }
+#anchor-abima .p-label{margin-top:-12px}
 
 
 
@@ -4857,6 +4858,24 @@ const PLANETS = [
   },
 
   {
+    id:'abima', label:'ABIMA',
+    icon:'<img src="./font/iconos/planetas/planeta_abima.png" alt="ABIMA" class="planet-fa" style="width:100%;height:100%;object-fit:contain;">',
+    size:128, ring:false,
+    grad:'radial-gradient(ellipse at 28% 22%, rgba(255,255,255,0.38) 0%, transparent 35%), linear-gradient(150deg, #bae6fd 0%, #38bdf8 25%, #0284c7 50%, #1e40af 75%, #172554 100%), radial-gradient(ellipse at 72% 74%, rgba(56,189,248,0.35) 0%, transparent 50%)',
+    shadow:'0 0 28px rgba(56,189,248,.9), 0 0 58px rgba(2,132,199,.45)',
+    shadowHover:'0 0 46px rgba(56,189,248,1), 0 0 92px rgba(2,132,199,.72)',
+    ringColor:'rgba(186,230,253,.82)', ringGlow:'rgba(56,189,248,.56)',
+    ringSize:'205%', ringIn:'24%', ringW:'7px', ringZ:'-14deg',
+    cx:51, cy:17,
+    orbitRx:0, orbitRy:0, orbitTilt:-18,
+    speed:58, startAngle:40,
+    url:'https://datastudio.google.com/embed/reporting/dd8444b0-e208-4f7f-aca5-78790387d527/page/p_j5gpuj8s2d',
+    subs:[
+      {label:'Administración de Bienes Inmuebles, Muebles y Automotores',url:'https://datastudio.google.com/embed/reporting/dd8444b0-e208-4f7f-aca5-78790387d527/page/p_j5gpuj8s2d',logo:'./font/iconos/ABIMA/abima_tablero.png'}
+    ]
+  },
+
+  {
     id:'salud',
     icon:'<img src="./universosalud.png" alt="Universo Salud" class="planet-fa" style="width:100%;height:100%;object-fit:contain;">',
     size:156, ring:false,
@@ -4911,7 +4930,8 @@ function planetIconSvgById(id){
     prestacion:'<img src="./font/iconos/planetas/prestacion de servicios.png" alt="" class="planet-fa" style="width:30px;height:30px;object-fit:contain;">',
     polvora:'<img src="./font/iconos/Polvora.png" alt="" class="planet-fa" style="width:30px;height:30px;object-fit:contain;">',
     ambiente:'<img src="./font/iconos/planetas/ambiente y salud.png" alt="" class="planet-fa" style="width:30px;height:30px;object-fit:contain;">',
-    participacion_social:'<img src="./font/iconos/planetas/participacion social.png" alt="" class="planet-fa" style="width:30px;height:30px;object-fit:contain;">'
+    participacion_social:'<img src="./font/iconos/planetas/participacion social.png" alt="" class="planet-fa" style="width:30px;height:30px;object-fit:contain;">',
+    abima:'<img src="./font/iconos/planetas/planeta_abima.png" alt="" class="planet-fa" style="width:30px;height:30px;object-fit:contain;">'
   };
   return icons[id] || '';
 }
@@ -7038,6 +7058,9 @@ function topicFullPinImageByPlanet(planetId, normLabel){
   const participacionIcons = {
     'participacion social': './font/iconos/participacion social/participacionsocial.png'
   };
+  const abimaIcons = {
+    'administracion de bienes inmuebles, muebles y automotores': './font/iconos/ABIMA/abima_tablero.png'
+  };
 
   if(planetId === 'vigilancia') return vigilanciaIcons[normLabel] || '';
   if(planetId === 'demografia') return demografiaIcons[normLabel] || '';
@@ -7047,6 +7070,7 @@ function topicFullPinImageByPlanet(planetId, normLabel){
   if(planetId === 'prestacion') return prestacionIcons[normLabel] || '';
   if(planetId === 'ambiente') return ambienteIcons[normLabel] || '';
   if(planetId === 'participacion_social') return participacionIcons[normLabel] || '';
+  if(planetId === 'abima') return abimaIcons[normLabel] || '';
   return '';
 }
 
