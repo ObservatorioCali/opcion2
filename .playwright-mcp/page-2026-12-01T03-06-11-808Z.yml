@@ -1,0 +1,64 @@
+- generic [active] [ref=f19e1]:
+  - banner:
+    - textbox "Buscar tablero..." [ref=f19e6]
+    - generic [ref=f19e8]:
+      - button "A-" [ref=f19e9] [cursor=pointer]
+      - button "A+" [ref=f19e10] [cursor=pointer]
+      - button [ref=f19e11] [cursor=pointer]
+  - button "Abrir menú" [ref=f19e16] [cursor=pointer]
+  - generic [ref=f19e18]:
+    - complementary:
+      - button "Cerrar menú"
+      - generic:
+        - img "OSAC"
+      - navigation:
+        - link "Inicio":
+          - /url: "#"
+        - group:
+          - generic "En-torno a tu Salud"
+        - generic: Enlaces de Interés
+        - link "Encuesta de Satisfacción":
+          - /url: https://docs.google.com/forms/d/e/1FAIpQLSe0a21SCMPKtJ86bBKkp0ptFXKH2QD-f3jXPhmngjL15T-gbw/viewform
+        - link "Mapa de Navegación":
+          - /url: "#"
+      - generic:
+        - generic: Visitas totales
+        - generic: "-"
+        - generic: ↑ 12% vs ayer
+      - generic:
+        - img "Cali"
+    - main [ref=f19e20]:
+      - img "galaxia" [ref=f19e22]
+      - generic:
+        - heading "Explora el universo de la salud en Cali" [level=1]: Explora el universode la saluden Cali
+        - paragraph: Conectamos datos,cuidamos vidas.
+        - generic:
+          - generic:
+            - generic:
+              - generic: "-"
+              - generic: Visitas totales
+          - generic:
+            - generic:
+              - generic: 55+
+              - generic: Tableros activos
+        - link "Conoce el universo En-torno a tu Salud" [ref=f19e23] [cursor=pointer]:
+          - /url: ./principal-entornos.html
+          - generic [aria-hidden] [ref=f19e25]: 
+      - link "Ir al Observatorio de Salud Pública Ir al Observatorio de Salud Pública" [ref=f19e26] [cursor=pointer]:
+        - /url: https://www.cali.gov.co/salud/publicaciones/169285/observatorio-de-salud-publica/
+      - generic:
+        - generic [ref=f19e27]: Financiero
+        - generic [ref=f19e30]: Demografía
+        - generic [ref=f19e33]: Salud Pública
+        - generic [ref=f19e37] [cursor=pointer]:
+          - generic: Vigilancia Epidemiológica
+          - button "Abrir tablero Vigilancia de Pólvora - temporada decembrina" [ref=f19e39]:
+            - generic: Vigilancia de Pólvora - temporada decembrina
+        - generic [ref=f19e40]: Planeación
+        - generic [ref=f19e43]: Prestación de Servicios
+        - generic [ref=f19e46]: Ambiente y Salud
+        - generic [ref=f19e49]: Participación Social
+        - generic [ref=f19e52]: ABIMA
+        - img "Universo Salud" [ref=f19e58] [cursor=pointer]
+  - iframe [ref=f19e59]:
+    - img "Cohete Obser" [ref=f21e4]

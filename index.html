@@ -303,6 +303,34 @@ body.cinematic-leave .cinematic-transition::after{
 }
 .planet:hover .p-label{opacity:1;transform:translateY(0)}
 
+/* Seasonal Pólvora comet orbiting Vigilancia Epidemiológica */
+.home-comet-orbit{
+  position:absolute;left:calc(50% + 140px);top:var(--comet-center-y,86px);
+  width:180px;height:120px;transform:translate(-50%,-50%);
+  z-index:8;pointer-events:none;
+}
+.home-comet-button{
+  position:absolute;left:50%;top:50%;width:100%;height:100%;padding:0;
+  transform:translate(-50%,-50%);
+  border:0;background:transparent;cursor:pointer;
+  pointer-events:auto;filter:drop-shadow(0 0 12px rgba(255,155,20,.45));
+}
+.home-comet-button img{display:block;width:100%;height:100%;object-fit:contain}
+.home-comet-label{
+  position:absolute;left:64%;top:100%;width:230px;transform:translate(-50%,4px);display:inline-flex;align-items:center;justify-content:center;
+  padding:5px 12px;border:1px solid rgba(255,177,45,.78);border-radius:999px;
+  background:rgba(25,12,5,.78);box-shadow:0 0 12px rgba(255,145,0,.28);
+  color:#fff7e6;font-size:12px;font-weight:800;line-height:1.15;letter-spacing:.2px;text-align:center;white-space:normal;
+  text-shadow:0 1px 4px rgba(0,0,0,.9);pointer-events:none;box-sizing:border-box;
+}
+.home-comet-button:hover{filter:drop-shadow(0 0 20px rgba(255,185,45,.8)) brightness(1.08)}
+.home-comet-button:focus-visible{outline:2px solid #ffd166;outline-offset:2px;border-radius:50%}
+@media (max-width:720px){
+  .home-comet-orbit{left:calc(50% + 105px);width:135px;height:90px}
+  .home-comet-label{left:35%;width:170px;padding:4px 8px;font-size:9px}
+}
+#anchor-vigilancia .p-label{position:relative;z-index:9}
+
 /* 3D sphere with rich planetary texture */
 .p-sphere{
   border-radius:50%;
@@ -4614,7 +4642,7 @@ body { margin:0; overflow-x:hidden; }
     <button type="button" class="pz-nav-btn" id="pz-next-btn" aria-label="Siguiente">&#8250;</button>
   </div>
   <button type="button" class="pz-side-comet" id="pz-side-comet" aria-label="Abrir Vigilancia Pólvora" title="Vigilancia Pólvora" onclick="openPolvoraFromSideComet(event)">
-    <span class="pz-side-comet-core"><img src="./font/iconos/cometa polvora.png" alt=""></span>
+    <span class="pz-side-comet-core"><img src="./font/Cometa_decembrino.png" alt=""></span>
     <span class="pz-side-comet-label">Pólvora</span>
   </button>
   <aside class="pz-intro-panel" id="pz-intro-panel" aria-label="Introducción vigilancia epidemiológica">
@@ -4884,7 +4912,7 @@ const PLANETS = [
     shadowHover:'0 0 46px rgba(167,139,250,1), 0 0 92px rgba(124,58,237,.72)',
     ringColor:'rgba(196,181,253,.82)', ringGlow:'rgba(167,139,250,.56)',
     ringSize:'220%', ringIn:'24%', ringW:'8px', ringZ:'-12deg',
-    cx:83, cy:26,
+    cx:87, cy:21,
     orbitRx:0, orbitRy:0, orbitTilt:-18,
     speed:42, startAngle:70,
     url:'./principal-entornos.html',
@@ -5066,6 +5094,14 @@ PLANETS.forEach(p => {
 
   planet.appendChild(sphere);
   planet.appendChild(lbl);
+
+  if(p.id === 'vigilancia'){
+    const cometOrbit = document.createElement('div');
+    cometOrbit.className = 'home-comet-orbit';
+    cometOrbit.style.setProperty('--comet-center-y', (renderedPlanetSize / 2 - 22) + 'px');
+    cometOrbit.innerHTML = '<button type="button" class="home-comet-button" aria-label="Abrir tablero Vigilancia de Pólvora - temporada decembrina" title="Vigilancia de Pólvora - temporada decembrina" onclick="openPolvoraFromSideComet(event)"><img src="./font/Cometa_decembrino.png" alt=""><span class="home-comet-label">Vigilancia de Pólvora - temporada decembrina</span></button>';
+    planet.appendChild(cometOrbit);
+  }
 
   planet.addEventListener('click', (event) => {
     if(p.id === 'salud'){
